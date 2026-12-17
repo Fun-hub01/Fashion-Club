@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STYLE HUB | Your Style, Your Identity | Ladies, Gents &amp; Kids Wear, Mathura</title>
+<meta name="description" content="STYLE HUB, Mathura. Trendy, affordable Ladies, Gents and Kids wear under one roof near GLA University, NH-19. Prices from ₹99. Call or WhatsApp 9258165292.">
+<meta name="theme-color" content="#1B1B1B">
+<meta property="og:title" content="STYLE HUB | Your Style, Your Identity">
+<meta property="og:description" content="Trendy, affordable Ladies, Gents and Kids wear under one roof. Near Ajhai Flyover, Mathura.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231B1B1B'/%3E%3Ctext x='50' y='66' font-size='50' text-anchor='middle' fill='%23B8912F' font-family='serif'%3ESH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F3;
+  --ink:#1B1B1B;
+  --gold:#B8912F;
+  --gold-soft:#D9BD72;
+  --beige:#EFE6D6;
+  --line:#E3DACB;
+  --muted:#6B645A;
+  --display:'Playfair Display',Georgia,serif;
+  --body:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --radius:14px;
+  --wrap:1180px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5.5vw,3.8rem)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{padding:96px 0;position:relative}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.8rem;display:block}
+.lead{color:var(--muted);max-width:56ch}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.98rem;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s;min-height:48px;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:var(--bg)}
+.btn-dark:hover{background:#000}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn-gold:hover{background:#9C7A24}
+.btn-outline{background:transparent;color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.5px}
+.logo-text{font-family:var(--display);font-weight:700;letter-spacing:.14em;font-size:1.1rem}
+.nav-links{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.nav-actions .btn{padding:10px 16px;min-height:42px;font-size:.9rem}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;color:var(--ink);place-items:center}
+.menu-toggle svg{width:22px;height:22px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:16px 20px;text-decoration:none;border-bottom:1px solid var(--line);font-weight:500}
+
+/* Hero */
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero-copy h1 em{color:var(--gold);font-style:italic}
+.hero-value{font-size:1.15rem;color:var(--muted);max-width:44ch;margin-bottom:28px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.proof{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted)}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:16px;height:16px;fill:var(--gold)}
+.trust-micro{margin-top:14px;font-size:.88rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+.trust-micro span::before{content:"✓ ";color:var(--gold);font-weight:700}
+.hero-visual{position:relative}
+.hero-frame{border-radius:var(--radius) var(--radius) 120px var(--radius);overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -30px rgba(27,27,27,.45)}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{position:absolute;left:-22px;bottom:34px;background:var(--ink);color:var(--gold);padding:16px 20px;border-radius:12px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
+.hero-badge strong{display:block;font-family:var(--display);font-size:1.5rem;color:var(--bg);line-height:1}
+.hero-badge small{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.hero-tape{position:absolute;right:-14px;top:28px;width:110px;height:auto;color:var(--gold)}
+
+/* Trust strip */
+.trust{background:var(--ink);color:var(--bg);padding:38px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.trust-grid strong{display:block;font-family:var(--display);font-size:2.2rem;color:var(--gold-soft);line-height:1.1}
+.trust-grid span{font-size:.88rem;letter-spacing:.04em;color:#CFC8BA}
+
+/* Collections / shop */
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-btn{border:1px solid var(--line);background:transparent;padding:10px 18px;border-radius:999px;font-family:inherit;font-size:.92rem;cursor:pointer;color:var(--muted);min-height:44px;transition:all .2s}
+.filter-btn.active,.filter-btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(27,27,27,.4)}
+.card.hidden{display:none}
+.card-wide{grid-column:span 7}
+.card-mid{grid-column:span 5}
+.card-sm{grid-column:span 4}
+.card-icon{width:52px;height:52px;border-radius:12px;background:var(--beige);display:grid;place-items:center;margin-bottom:18px;color:var(--ink)}
+.card-icon svg{width:26px;height:26px}
+.card-tag{position:absolute;top:18px;right:18px;background:var(--gold);color:#fff;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;font-weight:600}
+.card-cat{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.96rem;margin-bottom:18px}
+.price{font-family:var(--display);font-size:1.35rem;margin-bottom:18px}
+.price small{font-family:var(--body);font-size:.85rem;color:var(--muted);margin-left:4px}
+.card .btn{margin-top:auto;align-self:flex-start}
+.collection-note{margin-top:28px;font-size:.92rem;color:var(--muted)}
+
+/* Layout-breaking moment: Visit banner */
+.visit{background:var(--beige);overflow:hidden}
+.visit-inner{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;min-height:440px}
+.visit-copy{padding:80px 56px 80px max(20px,calc((100vw - var(--wrap))/2 + 20px));display:flex;flex-direction:column;justify-content:center}
+.visit-copy h2{margin-bottom:18px}
+.visit-img{position:relative;margin-right:-6vw}
+.visit-img img{width:100%;height:100%;object-fit:cover;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.visit-list{list-style:none;padding:0;margin:22px 0 30px}
+.visit-list li{padding:10px 0;border-bottom:1px dashed #cdbfa6;display:flex;gap:12px;align-items:flex-start}
+.visit-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:9px;flex:none}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+.owner{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.initials{width:150px;height:150px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-family:var(--display);font-size:3.2rem;font-weight:600;border:4px solid var(--beige);box-shadow:0 0 0 1px var(--gold)}
+.owner-name{font-family:var(--display);font-size:1.3rem;margin:0}
+.owner-role{color:var(--muted);font-size:.92rem;margin:0}
+.diff-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.diff-list li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.diff-list svg{width:28px;height:28px;color:var(--gold);margin-top:2px}
+.diff-list strong{display:block;font-weight:600}
+.diff-list span{color:var(--muted);font-size:.94rem}
+
+/* Gallery */
+.gallery{background:#F4EEE3}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.gallery-grid figure{margin:0;position:relative;overflow:hidden;border-radius:var(--radius);background:var(--beige)}
+.gallery-grid figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gallery-grid figure:nth-child(4){grid-row:span 2}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery-grid figure:hover img{transform:scale(1.05)}
+.gallery-grid figcaption{position:absolute;left:14px;bottom:14px;background:rgba(27,27,27,.85);color:var(--bg);font-size:.8rem;padding:6px 12px;border-radius:999px;letter-spacing:.04em}
+
+/* Testimonials */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column}
+.review:nth-child(2){transform:translateY(24px)}
+.review blockquote{margin:14px 0 22px;font-size:1rem;color:var(--ink);font-style:italic}
+.review footer{margin-top:auto;font-size:.9rem;color:var(--muted)}
+.review footer strong{display:block;color:var(--ink);font-weight:600}
+
+/* Pricing */
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.price-block h3{font-size:1.1rem;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-family:var(--body);font-weight:600;margin-bottom:6px}
+.price-list{list-style:none;padding:0;margin:0}
+.price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px dotted #c9bda6;font-size:.98rem}
+.price-list span:last-child{font-family:var(--display);font-weight:600;white-space:nowrap}
+.price-note{font-size:.88rem;color:var(--muted);margin-top:14px}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--bg)}
+.contact .eyebrow{color:var(--gold-soft)}
+.contact .lead{color:#BDB6A8}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.contact-methods{display:grid;gap:14px;margin-top:30px}
+.method{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid #3a3a3a;border-radius:12px;text-decoration:none;transition:border-color .2s,background .2s}
+.method:hover{border-color:var(--gold);background:#242424}
+.method-icon{width:44px;height:44px;border-radius:10px;background:#2b2b2b;display:grid;place-items:center;color:var(--gold-soft);flex:none}
+.method-icon svg{width:22px;height:22px}
+.method strong{display:block;font-weight:600}
+.method span{font-size:.9rem;color:#BDB6A8}
+.hours-table{width:100%;border-collapse:collapse;margin:18px 0 26px}
+.hours-table td{padding:12px 0;border-bottom:1px solid #3a3a3a;font-size:.96rem}
+.hours-table td:last-child{text-align:right;color:var(--gold-soft);font-weight:500}
+.map-frame{border-radius:var(--radius);overflow:hidden;border:1px solid #3a3a3a;height:340px;background:#222}
+.map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(.15) contrast(1.05)}
+.address{margin-top:14px;font-size:.92rem;color:#BDB6A8}
+
+/* Footer */
+footer.site-footer{background:#111;color:#BDB6A8;padding:64px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;align-items:start}
+.footer-brand .logo-text{color:var(--bg)}
+.footer-brand p{margin-top:12px;color:#8E887C;max-width:34ch}
+.footer-grid h4{font-family:var(--body);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 14px;font-weight:600}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer-grid a{text-decoration:none;color:#BDB6A8;font-size:.95rem}
+.footer-grid a:hover{color:var(--bg)}
+.footer-cta{margin-top:44px;padding:30px;border:1px solid #2e2e2e;border-radius:var(--radius);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-cta strong{font-family:var(--display);font-size:1.5rem;color:var(--bg);font-weight:600}
+.footer-bottom{margin-top:36px;padding-top:22px;border-top:1px solid #2a2a2a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.84rem;color:#7d776c}
+.built{font-size:.7rem;letter-spacing:.08em;color:#6f6a60}
+
+/* Sticky mobile bar */
+.mobile-bar{display:none}
+
+/* Small, shared */
+.fade{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.fade.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Responsive */
+@media (max-width:1080px){
+  .cards{grid-template-columns:repeat(6,1fr)}
+  .card-wide,.card-mid{grid-column:span 6}
+  .card-sm{grid-column:span 3}
+  .nav-links{gap:20px}
+  .about-grid{gap:48px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  section{padding:72px 0}
+  .hero{padding:44px 0 72px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-visual{max-width:460px}
+  .hero-badge{left:14px}
+  .nav-links,.nav-actions .btn-hide-sm{display:none}
+  .menu-toggle{display:grid}
+  .trust-grid{grid-template-columns:repeat(2,1fr);gap:26px}
+  .visit-inner{grid-template-columns:1fr}
+  .visit-copy{padding:64px 20px 40px}
+  .visit-img{margin:0 0 0 0;height:300px}
+  .visit-img img{clip-path:none}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .reviews{grid-template-columns:1fr}
+  .review:nth-child(2){transform:none}
+  .pricing-grid{grid-template-columns:1fr;gap:44px}
+  .contact-grid{grid-template-columns:1fr;gap:44px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .gallery-grid figure:nth-child(1){grid-column:span 2;grid-row:span 1}
+  .gallery-grid figure:nth-child(4){grid-row:span 1}
+}
+@media (max-width:768px){
+  body{padding-bottom:76px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + var(--safe-b));background:rgba(251,248,243,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px rgba(0,0,0,.4)}
+  .mobile-bar a{min-height:50px;font-size:.98rem}
+  .mobile-bar .btn-dark{background:var(--ink);color:var(--gold)}
+  .mobile-bar .btn-gold{background:#25D366;border-color:#25D366;color:#fff}
+  .cards{grid-template-columns:1fr}
+  .card-wide,.card-mid,.card-sm{grid-column:span 1}
+  .hero-tape{display:none}
+  .section-head{margin-bottom:30px}
+  .footer-cta{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .trust-grid strong{font-size:1.8rem}
+  .gallery-grid{grid-template-columns:1fr;grid-auto-rows:240px}
+  .gallery-grid figure:nth-child(1){grid-column:span 1}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%}
+  .hero-badge{bottom:18px;left:12px;padding:12px 14px}
+  .hero-badge strong{font-size:1.2rem}
+  .card{padding:24px}
+  .hours-table td{font-size:.9rem}
+  .logo-text{font-size:1rem}
+  .nav .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .fade{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG sprite: tape-measure stitched motif + icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-dress" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M9 3h6l1.5 4-2 1.5V21H9.5V8.5L7.5 7z M9 3c0 1.5 1.5 2.5 3 2.5S15 4.5 15 3"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M8 3 4 5l-2 4 3 1.5V21h14V10.5L21 9l-2-4-4-2c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/></symbol>
+    <symbol id="i-kids" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M7 21v-6l-1.5-3h13L17 15v6M9 12l3 2 3-2"/></symbol>
+    <symbol id="i-jeans" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 3h14l-1 18h-4l-2-10-2 10H6z M5 3l2 6M19 3l-2 6"/></symbol>
+    <symbol id="i-tee" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M8 3 3 6l2 4 2-1v10h10V9l2 1 2-4-5-3c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/><path stroke="currentColor" stroke-width="1.4" fill="none" d="M10 13h4"/></symbol>
+    <symbol id="i-tie" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M9 3h6l-1 3 3 2-4 13-4-13 3-2z"/></symbol>
+    <symbol id="i-scarf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6 3h12v4l-6 2-6-2zM9 9v12h6V9"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 21c0-4 3-6 7-6s7 2 7 6M10 8h.01M14 8h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8.9-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.6 4c.6.3 1.1.4 1.5.5a3.6 3.6 0 0 0 1.7.1 2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 7.5 20 19M8.5 16.5 20 5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 16 16 3l5 5L8 21z M7 12l2 2M10 9l2 2M13 6l2 2"/></symbol>
+    <symbol id="i-stitch" viewBox="0 0 360 14" preserveAspectRatio="none"><path d="M2 7h356" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 5"/><rect x="0" y="0" width="360" height="14" fill="none"/></symbol>
+  </defs>
+</svg>
+
+<!-- Header -->
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="STYLE HUB home">
+      <span class="logo-mark">SH</span>
+      <span class="logo-text">STYLE HUB</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#pricing">Prices</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="tel:+919258165292">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg> Call
+      </a>
+      <a class="btn btn-gold" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27d%20like%20to%20know%20more%20about%20your%20collection" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+      </a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#shop">Shop by Category</a>
+    <a href="#visit">Visit Our Store</a>
+    <a href="#about">About Us</a>
+    <a href="#pricing">Price List</a>
+    <a href="#contact">Contact &amp; Map</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- 2. Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy fade">
+      <span class="eyebrow">Ladies · Gents · Kids Wear</span>
+      <h1>Dress for who you <em>are</em>, at prices that make sense.</h1>
+      <p class="hero-value">Trendy kurtis, denim, graphic tees and festive wear for the whole family, all under one roof on NH-19, Mathura. Prices start at ₹99.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%20want%20to%20enquire%20about%20your%20collection" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Enquire on WhatsApp
+        </a>
+        <a class="btn btn-outline" href="tel:+919258165292">
+          <svg aria-hidden="true"><use href="#i-phone"/></svg> Call 9258165292
+        </a>
+      </div>
+      <div class="proof">
+        <span class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        </span>
+        <span>Walk-ins welcome, every day of the week</span>
+      </div>
+      <div class="trust-micro">
+        <span>Latest styles</span>
+        <span>Fair, fixed prices</span>
+        <span>Family-friendly shopping</span>
+      </div>
+    </div>
+
+    <div class="hero-visual fade">
+      <div class="hero-frame">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000&auto=format&fit=crop&q=85" alt="Clothing racks inside a modern fashion store" loading="eager" fetchpriority="high">
+      </div>
+      <div class="hero-badge">
+        <strong>₹99+</strong>
+        <small>Prices start from</small>
+      </div>
+      <svg class="hero-tape" viewBox="0 0 110 150" aria-hidden="true">
+        <rect x="8" y="4" width="94" height="142" rx="16" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="55" cy="46" r="26" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M55 20v52M40 46h30" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M22 96h66M22 108h66M22 120h66" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Trust strip -->
+<div class="trust" aria-label="Store highlights">
+  <div class="wrap trust-grid">
+    <div><strong>Est. 2026</strong><span>Newly opened in Mathura</span></div>
+    <div><strong>3</strong><span>Collections under one roof</span></div>
+    <div><strong>12 hrs</strong><span>Open daily for you</span></div>
+    <div><strong>₹99</strong><span>Starting price on select items</span></div>
+  </div>
+</div>
+
+<!-- 4. Shop / Services -->
+<section id="shop">
+  <div class="wrap">
+    <div class="section-head fade">
+      <div>
+        <span class="eyebrow">Shop by Category</span>
+        <h2>Three collections, one address.</h2>
+        <p class="lead">Browse by who you are shopping for. Every piece below has a starting price, and you can ask us about any item on WhatsApp.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Filter collections">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="ladies" role="tab" aria-selected="false">Ladies</button>
+        <button class="filter-btn" data-filter="gents" role="tab" aria-selected="false">Gents</button>
+        <button class="filter-btn" data-filter="kids" role="tab" aria-selected="false">Kids</button>
+      </div>
+    </div>
+
+    <div class="cards" id="productGrid">
+
+      <article class="card card-wide fade" data-cat="ladies">
+        <span class="card-tag">Featured</span>
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-dress"/></svg></div>
+        <div class="card-cat">Ladies</div>
+        <h3>Trendy Kurti &amp; Palazzo Sets</h3>
+        <p>Easy-to-wear everyday sets in soft fabrics, with modern cuts and prints for work, college and family occasions.</p>
+        <div class="price">Starting ₹399 <small>₹399 – ₹1,299</small></div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Trendy%20Kurti%20%26%20Palazzo%20Sets" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-mid fade" data-cat="ladies">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-shirt"/></svg></div>
+        <div class="card-cat">Ladies</div>
+        <h3>Formal Shirts &amp; Trousers</h3>
+        <p>Office-ready separates with clean tailoring and a comfortable fit.</p>
+        <div class="price">₹500 – ₹800</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Formal%20Shirts%20%26%20Trousers%20for%20ladies" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-sm fade" data-cat="ladies">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-jeans"/></svg></div>
+        <div class="card-cat">Ladies</div>
+        <h3>Jeans &amp; Denim</h3>
+        <p>Fits and washes that move with you.</p>
+        <div class="price">₹499 – ₹1,199</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Ladies%20Jeans%20%26%20Denim" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-sm fade" data-cat="gents">
+        <span class="card-tag">Featured</span>
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-tee"/></svg></div>
+        <div class="card-cat">Gents</div>
+        <h3>Trendy Graphic T-Shirts</h3>
+        <p>Bold prints and everyday comfort in cotton blends.</p>
+        <div class="price">Starting ₹199 <small>₹199 – ₹499</small></div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Trendy%20Graphic%20T-Shirts" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-wide fade" data-cat="gents">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-shirt"/></svg></div>
+        <div class="card-cat">Gents</div>
+        <h3>Casual, Denim &amp; Premium Jeans</h3>
+        <p>Casual and denim shirts, premium jeans and trousers, and formal shirts and trousers for work and occasions.</p>
+        <div class="price">₹349 – ₹1,499 <small>Shirts, jeans and trousers</small></div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Men%27s%20Casual%20Shirts%20and%20Jeans" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-mid fade" data-cat="gents">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-tie"/></svg></div>
+        <div class="card-cat">Gents</div>
+        <h3>Ethnic Wear &amp; Kurta Pyjama</h3>
+        <p>Festive and everyday kurta sets for weddings, pooja and Eid.</p>
+        <div class="price">₹599 – ₹1,899</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Men%27s%20Kurta%20Pyjama" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-sm fade" data-cat="kids">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-baby"/></svg></div>
+        <div class="card-cat">Kids</div>
+        <h3>Infant &amp; Newborn Sets</h3>
+        <p>Soft, gentle clothing for the little ones.</p>
+        <div class="price">₹149 – ₹499</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Infant%20%26%20Newborn%20Clothing%20Sets" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-sm fade" data-cat="kids">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-kids"/></svg></div>
+        <div class="card-cat">Kids</div>
+        <h3>Girls Frocks &amp; Party Dresses</h3>
+        <p>Twirl-ready frocks for birthdays and celebrations.</p>
+        <div class="price">₹299 – ₹999</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Girls%20Frocks%20%26%20Party%20Dresses" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+      <article class="card card-sm fade" data-cat="kids">
+        <div class="card-icon"><svg aria-hidden="true"><use href="#i-scarf"/></svg></div>
+        <div class="card-cat">Kids</div>
+        <h3>Boys Tees &amp; Shorts</h3>
+        <p>Easy casual sets that survive playtime.</p>
+        <div class="price">₹199 – ₹699</div>
+        <a class="btn btn-dark" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27m%20interested%20in%20Boys%20Casual%20Tees%20%26%20Shorts" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Ask about this
+        </a>
+      </article>
+
+    </div>
+    <p class="collection-note fade">Prices are indicative ranges. For sizes and current stock, WhatsApp or call us on 9258165292.</p>
+  </div>
+</section>
+
+<!-- Layout-breaking Visit moment -->
+<section class="visit" id="visit" style="padding:0">
+  <div class="visit-inner">
+    <div class="visit-copy fade">
+      <span class="eyebrow">Visit Our Store</span>
+      <h2>Find us on NH-19, right by GLA University.</h2>
+      <p class="lead">Look for us near the Ajhai Flyover (Pull) in Mathura. Come in, browse the full range across all three collections, and try on what catches your eye.</p>
+      <ul class="visit-list">
+        <li>Ladies, Gents and Kids wear under one roof</li>
+        <li>Open 12 hours daily, call to confirm today's timings</li>
+        <li>Easy parking nearby on the highway side</li>
+      </ul>
+      <div class="hero-ctas">
+        <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=STYLE+HUB+Ajhai+Flyover+Pull+GLA+University+NH-19+Mathura" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-pin"/></svg> Get Directions
+        </a>
+        <a class="btn btn-outline" href="tel:+919258165292">
+          <svg aria-hidden="true"><use href="#i-phone"/></svg> Call Before You Visit
+        </a>
+      </div>
+    </div>
+    <div class="visit-img">
+      <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1200&auto=format&fit=crop&q=85" alt="Inside a premium clothing store with neatly arranged racks" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- 5. About -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="owner fade">
+      <div class="initials" aria-label="Owner initials GM">GM</div>
+      <div>
+        <p class="owner-name">Ghanshyam</p>
+        <p class="owner-role">Owner, STYLE HUB</p>
+      </div>
+      <span class="eyebrow" style="margin:0">Your Style, Your Identity</span>
+    </div>
+
+    <div class="fade">
+      <span class="eyebrow">About Us</span>
+      <h2>A store built for the neighbourhood, started in 2026.</h2>
+      <p>I opened STYLE HUB in 2026 because the families around GLA University kept asking where they could buy trendy clothes without travelling into the city. So I put together a shop that has something for the mother, the father and the children in the same visit.</p>
+      <p>Every rack is picked with the people who walk in the door in mind: college students looking for a good denim, parents wanting a festive outfit for a cousin's wedding, and little ones who need comfortable clothes that last through a whole season of play.</p>
+      <p>Come by, say hello, and tell me what you need. If I don't have it on the rack today, I'll help you find it.</p>
+
+      <ul class="diff-list">
+        <li>
+          <svg aria-hidden="true"><use href="#i-tag"/></svg>
+          <div><strong>Fair, honest prices</strong><span>Clear ranges on every collection, with no hidden charges at the counter.</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-scissors"/></svg>
+          <div><strong>All three collections together</strong><span>Shop for the whole family in a single visit, not three different stores.</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-ruler"/></svg>
+          <div><strong>Help with sizing</strong><span>Not sure about the fit? Ask us and we will help you pick the right size.</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-check"/></svg>
+          <div><strong>Easy to reach</strong><span>Call or WhatsApp 9258165292 before you come in, and we will reply quickly.</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#i-clock"/></svg>
+          <div><strong>Open 12 hours a day</strong><span>Long hours, so you can drop in after work or on the weekend.</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Gallery -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head fade">
+      <div>
+        <span class="eyebrow">Inside STYLE HUB</span>
+        <h2>A look around the store.</h2>
+      </div>
+      <a class="btn btn-outline" href="https://www.instagram.com/gm_legend01/" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-ig"/></svg> See more on Instagram
+      </a>
+    </div>
+    <div class="gallery-grid">
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&auto=format&fit=crop&q=85" alt="Ladies fashion collection on display" loading="lazy">
+        <figcaption>Ladies Collection</figcaption>
+      </figure>
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=800&auto=format&fit=crop&q=85" alt="Men's fashion collection on display" loading="lazy">
+        <figcaption>Gents Collection</figcaption>
+      </figure>
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=800&auto=format&fit=crop&q=85" alt="Kids fashion collection on display" loading="lazy">
+        <figcaption>Kids Collection</figcaption>
+      </figure>
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&auto=format&fit=crop&q=85" alt="Clothing displayed on racks" loading="lazy">
+        <figcaption>Fresh Arrivals</figcaption>
+      </figure>
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&auto=format&fit=crop&q=85&crop=entropy" alt="Fashion store interior with clothing racks" loading="lazy">
+        <figcaption>Store Floor</figcaption>
+      </figure>
+      <figure class="fade">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&auto=format&fit=crop&q=85&crop=entropy" alt="Premium clothing store with neat displays" loading="lazy">
+        <figcaption>Premium Display</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Testimonials -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head fade" style="margin-bottom:48px">
+      <div>
+        <span class="eyebrow">What Customers Say</span>
+        <h2>Kind words from our neighbours.</h2>
+      </div>
+    </div>
+    <div class="reviews">
+      <!-- Replace with real customer reviews before publishing. -->
+      <figure class="review fade" style="margin:0">
+        <span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
+        <blockquote>"Bought my daughter two frocks for her birthday. Good quality for the price and the staff helped us pick the right size without any fuss."</blockquote>
+        <footer><strong>Priya S.</strong>GLA University area, Mathura</footer>
+      </figure>
+      <figure class="review fade" style="margin:0">
+        <span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
+        <blockquote>"Picked up three graphic tees for college at under ₹600 total. Prints look sharp and the cloth has not faded after a few washes."</blockquote>
+        <footer><strong>Rahul K.</strong>Pull, Mathura</footer>
+      </figure>
+      <figure class="review fade" style="margin:0">
+        <span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
+        <blockquote>"Got my husband's kurta pyjama for Janmashtami here. Nice range, reasonable rates, and Ghanshyam ji was patient with all our questions."</blockquote>
+        <footer><strong>Meena D.</strong>Mathura city</footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Pricing -->
+<section id="pricing" style="background:var(--beige)">
+  <div class="wrap">
+    <div class="section-head fade">
+      <div>
+        <span class="eyebrow">Price List</span>
+        <h2>Clear prices, nothing hidden.</h2>
+        <p class="lead">Here is what each collection starts from. Final price depends on fabric, design and size.</p>
+      </div>
+    </div>
+    <div class="pricing-grid fade">
+      <div class="price-block">
+        <h3>Ladies Wear</h3>
+        <ul class="price-list">
+          <li><span>Trendy Kurti &amp; Palazzo Sets</span><span>₹399 – ₹1,299</span></li>
+          <li><span>Formal Shirts &amp; Trousers</span><span>₹500 – ₹800</span></li>
+          <li><span>Jeans &amp; Denim</span><span>₹499 – ₹1,199</span></li>
+          <li><span>Casual Tops, T-Shirts &amp; Lowers</span><span>₹199 – ₹599</span></li>
+          <li><span>Fancy Dupattas &amp; Stoles</span><span>₹99 – ₹399</span></li>
+        </ul>
+      </div>
+      <div class="price-block">
+        <h3>Gents Wear</h3>
+        <ul class="price-list">
+          <li><span>Casual &amp; Denim Shirts</span><span>₹349 – ₹999</span></li>
+          <li><span>Premium Jeans &amp; Trousers</span><span>₹599 – ₹1,499</span></li>
+          <li><span>Trendy Graphic T-Shirts</span><span>₹199 – ₹499</span></li>
+          <li><span>Formal Wear (Shirts &amp; Trousers)</span><span>₹399 – ₹1,199</span></li>
+          <li><span>Ethnic Wear (Kurta Pyjama)</span><span>₹599 – ₹1,899</span></li>
+        </ul>
+      </div>
+      <div class="price-block" style="grid-column:1/-1">
+        <h3>Kids Wear</h3>
+        <ul class="price-list" style="columns:2;column-gap:56px">
+          <li style="break-inside:avoid"><span>Infant &amp; Newborn Clothing Sets</span><span>₹149 – ₹499</span></li>
+          <li style="break-inside:avoid"><span>Boys Casual Tees &amp; Shorts</span><span>₹199 – ₹699</span></li>
+          <li style="break-inside:avoid"><span>Girls Frocks &amp; Party Dresses</span><span>₹299 – ₹999</span></li>
+          <li style="break-inside:avoid"><span>Kids Ethnic &amp; Festive Wear</span><span>₹399 – ₹1,299</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-note fade">All prices are in Indian Rupees (₹). Ask us on WhatsApp for the latest prices on any item.</p>
+  </div>
+</section>
+
+<!-- 9. Contact -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="fade">
+      <span class="eyebrow">Contact &amp; Hours</span>
+      <h2>Come say hello.</h2>
+      <p class="lead">Call, WhatsApp or drop by. We are happy to help you find what you need.</p>
+
+      <div class="contact-methods">
+        <a class="method" href="tel:+919258165292">
+          <span class="method-icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <span><strong>Call us</strong><span>+91 92581 65292</span></span>
+        </a>
+        <a class="method" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27d%20like%20to%20enquire%20about%20your%20collection" target="_blank" rel="noopener">
+          <span class="method-icon"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <span><strong>WhatsApp us</strong><span>Quick replies for enquiries</span></span>
+        </a>
+        <a class="method" href="mailto:gmkiller112@gmail.com">
+          <span class="method-icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <span><strong>Email</strong><span>gmkiller112@gmail.com</span></span>
+        </a>
+        <a class="method" href="https://www.instagram.com/gm_legend01/" target="_blank" rel="noopener">
+          <span class="method-icon"><svg aria-hidden="true"><use href="#i-ig"/></svg></span>
+          <span><strong>Instagram</strong><span>@gm_legend01</span></span>
+        </a>
+      </div>
+
+      <h3 style="margin-top:36px;color:var(--gold-soft);font-family:var(--body);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase">Store Hours</h3>
+      <table class="hours-table">
+        <tr><td>Monday to Sunday</td><td>Open 12 hours daily</td></tr>
+        <tr><td>Exact timings</td><td>Call to confirm</td></tr>
+      </table>
+    </div>
+
+    <div class="fade">
+      <div class="map-frame">
+        <iframe title="STYLE HUB location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://maps.google.com/maps?q=STYLE%20HUB%2C%20Near%20Ajhai%20Flyover%20(Pull)%2C%20GLA%20University%2C%20NH-19%2C%20Mathura%2C%20Uttar%20Pradesh%2C%20India&output=embed"></iframe>
+      </div>
+      <p class="address"><strong style="color:var(--bg)">Address:</strong> Near the Ajhai Flyover (Pull), right by GLA University on NH-19, Mathura, Uttar Pradesh, India.</p>
+      <p style="margin-top:20px"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=STYLE+HUB+Ajhai+Flyover+Pull+GLA+University+NH-19+Mathura" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-pin"/></svg> Open in Google Maps</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 10. Footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark">SH</span>
+          <span class="logo-text">STYLE HUB</span>
+        </a>
+        <p>Your Style, Your Identity. Trendy, affordable Ladies, Gents and Kids wear in Mathura.</p>
+      </div>
+      <nav>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#shop">Shop by Category</a></li>
+          <li><a href="#visit">Visit Our Store</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#pricing">Price List</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a href="tel:+919258165292">9258165292</a></li>
+          <li><a href="mailto:gmkiller112@gmail.com">gmkiller112@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/gm_legend01/" target="_blank" rel="noopener">Instagram @gm_legend01</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-cta">
+      <strong>Ready to find your look?</strong>
+      <a class="btn btn-gold" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%20want%20to%20know%20about%20your%20latest%20arrivals" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg> Chat with us on WhatsApp
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> STYLE HUB. All rights reserved.</span>
+      <span class="built">built with ❤️ by 21.coders</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile bar -->
+<div class="mobile-bar" role="region" aria-label="Quick contact">
+  <a class="btn btn-dark" href="tel:+919258165292">
+    <svg aria-hidden="true"><use href="#i-phone"/></svg> Call
+  </a>
+  <a class="btn btn-gold" href="https://wa.me/919258165292?text=Hi%20STYLE%20HUB%2C%20I%27d%20like%20to%20enquire%20about%20your%20collection" target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+  </a>
+</div>
+
+<script>
+// Current year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Mobile menu toggle
+(function(){
+  var btn = document.getElementById('menuToggle');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+// Category filters
+(function(){
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#productGrid .card');
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.getAttribute('data-filter');
+      buttons.forEach(function(x){
+        var on = x === b;
+        x.classList.toggle('active', on);
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      cards.forEach(function(c){
+        c.classList.toggle('hidden', f !== 'all' && c.getAttribute('data-cat') !== f);
+      });
+    });
+  });
+})();
+
+// Scroll reveal
+(function(){
+  var items = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  items.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
